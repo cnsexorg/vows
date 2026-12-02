@@ -1,0 +1,21 @@
+{
+  "name": "@shan-you-mu/vows",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@shan-you-mu/content": "file:../poignant-love-stories",
+    "@shan-you-mu/core": "file:../core",
+    "@shan-you-mu/images": "file:../images",
+    "astro": "^7.4.14"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}
+
