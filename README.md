@@ -9,7 +9,7 @@ This repo intentionally contains no `src/pages/`, `src/components/`, or `src/sty
 - `site.config.mjs` — domain, names, tagline, accent
 - `astro.config.mjs` — Astro config; registers the shared integration
 - `public/CNAME` — custom domain
-- `.github/workflows/deploy.yml` — calls `shan-you-mu/core/.github/workflows/deploy-static.yml`
+- `.github/workflows/deploy.yml` — calls `cnsexorg/core/.github/workflows/deploy-static.yml`
 
 ## Build
 

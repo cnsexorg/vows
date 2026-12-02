@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   deploy:
-    uses: shan-you-mu/core/.github/workflows/deploy-static.yml@main
+    uses: cnsexorg/core/.github/workflows/deploy-static.yml@main
     with:
       site_name: vows
     secrets: inherit
