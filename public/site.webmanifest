@@ -1,0 +1,22 @@
+{
+  "name": "誓 · 山有木",
+  "short_name": "誓",
+  "description": "誓之门：婚礼、聘礼与嫁妆、家庭、相守、承诺与背叛。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#9b7a3f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

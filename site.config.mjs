@@ -9,5 +9,6 @@ export default {
   "taglineEn": "Promises and their price",
   "descriptionZh": "誓之门：婚礼、聘礼与嫁妆、家庭、相守、承诺与背叛。",
   "descriptionEn": "The door of Vows: weddings, bride price and dowry, family, companionship, promises, and betrayal.",
-  "accent": "#9b7a3f"
+  "accent": "#9b7a3f",
+  "accentDark": "#c9a25e"
 };
